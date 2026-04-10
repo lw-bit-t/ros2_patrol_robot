@@ -1,0 +1,60 @@
+[0.618s] Invoking command in '/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/leiwen/dev_ws/install/learning_urdf:/home/leiwen/dev_ws/install/learning_topic:/home/leiwen/dev_ws/install/learning_tf:/home/leiwen/dev_ws/install/learning_service:/home/leiwen/dev_ws/install/learning_qos:/home/leiwen/dev_ws/install/learning_pkg_python:/home/leiwen/dev_ws/install/learning_parameter:/home/leiwen/dev_ws/install/learning_node:/home/leiwen/dev_ws/install/learning_launch:/home/leiwen/dev_ws/install/learning_action:/home/leiwen/dev_ws/install/learning_gazebo_harmonic:/home/leiwen/dev_ws/install/learning_gazebo:/home/leiwen/dev_ws/install/learning_cv /usr/local/bin/cmake /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/src/fishbot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2
+[0.625s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.625s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.625s]   CMake.
+[0.625s] 
+[0.625s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.625s]   to tell CMake that the project requires at least <min> but has been updated
+[0.625s]   to work with policies introduced by <max> or earlier.
+[0.625s] 
+[0.626s] [0m
+[0.695s] -- The C compiler identification is GNU 9.5.0
+[0.771s] -- The CXX compiler identification is GNU 9.5.0
+[0.787s] -- Detecting C compiler ABI info
+[0.891s] -- Detecting C compiler ABI info - done
+[0.908s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.909s] -- Detecting C compile features
+[0.909s] -- Detecting C compile features - done
+[0.926s] -- Detecting CXX compiler ABI info
+[1.030s] -- Detecting CXX compiler ABI info - done
+[1.049s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.049s] -- Detecting CXX compile features
+[1.050s] -- Detecting CXX compile features - done
+[1.064s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.296s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.466s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.675s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.677s] -- Added test 'lint_cmake' to check CMake code style
+[1.678s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.680s] -- Added test 'xmllint' to check XML markup files
+[1.686s] -- Configuring done (1.1s)
+[1.688s] -- Generating done (0.0s)
+[1.690s] -- Build files have been written to: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2
+[1.719s] Invoked command in '/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/leiwen/dev_ws/install/learning_urdf:/home/leiwen/dev_ws/install/learning_topic:/home/leiwen/dev_ws/install/learning_tf:/home/leiwen/dev_ws/install/learning_service:/home/leiwen/dev_ws/install/learning_qos:/home/leiwen/dev_ws/install/learning_pkg_python:/home/leiwen/dev_ws/install/learning_parameter:/home/leiwen/dev_ws/install/learning_node:/home/leiwen/dev_ws/install/learning_launch:/home/leiwen/dev_ws/install/learning_action:/home/leiwen/dev_ws/install/learning_gazebo_harmonic:/home/leiwen/dev_ws/install/learning_gazebo:/home/leiwen/dev_ws/install/learning_cv /usr/local/bin/cmake /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/src/fishbot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2
+[1.721s] Invoking command in '/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/leiwen/dev_ws/install/learning_urdf:/home/leiwen/dev_ws/install/learning_topic:/home/leiwen/dev_ws/install/learning_tf:/home/leiwen/dev_ws/install/learning_service:/home/leiwen/dev_ws/install/learning_qos:/home/leiwen/dev_ws/install/learning_pkg_python:/home/leiwen/dev_ws/install/learning_parameter:/home/leiwen/dev_ws/install/learning_node:/home/leiwen/dev_ws/install/learning_launch:/home/leiwen/dev_ws/install/learning_action:/home/leiwen/dev_ws/install/learning_gazebo_harmonic:/home/leiwen/dev_ws/install/learning_gazebo:/home/leiwen/dev_ws/install/learning_cv /usr/local/bin/cmake --build /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2 -- -j16 -l16
+[1.758s] Invoked command in '/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/leiwen/dev_ws/install/learning_urdf:/home/leiwen/dev_ws/install/learning_topic:/home/leiwen/dev_ws/install/learning_tf:/home/leiwen/dev_ws/install/learning_service:/home/leiwen/dev_ws/install/learning_qos:/home/leiwen/dev_ws/install/learning_pkg_python:/home/leiwen/dev_ws/install/learning_parameter:/home/leiwen/dev_ws/install/learning_node:/home/leiwen/dev_ws/install/learning_launch:/home/leiwen/dev_ws/install/learning_action:/home/leiwen/dev_ws/install/learning_gazebo_harmonic:/home/leiwen/dev_ws/install/learning_gazebo:/home/leiwen/dev_ws/install/learning_cv /usr/local/bin/cmake --build /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2 -- -j16 -l16
+[1.761s] Invoking command in '/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/leiwen/dev_ws/install/learning_urdf:/home/leiwen/dev_ws/install/learning_topic:/home/leiwen/dev_ws/install/learning_tf:/home/leiwen/dev_ws/install/learning_service:/home/leiwen/dev_ws/install/learning_qos:/home/leiwen/dev_ws/install/learning_pkg_python:/home/leiwen/dev_ws/install/learning_parameter:/home/leiwen/dev_ws/install/learning_node:/home/leiwen/dev_ws/install/learning_launch:/home/leiwen/dev_ws/install/learning_action:/home/leiwen/dev_ws/install/learning_gazebo_harmonic:/home/leiwen/dev_ws/install/learning_gazebo:/home/leiwen/dev_ws/install/learning_cv /usr/local/bin/cmake --install /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2
+[1.767s] -- Install configuration: ""
+[1.767s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/launch
+[1.767s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/launch/navigation2.launch.py
+[1.768s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps
+[1.768s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/room.pgm
+[1.768s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/room.yaml
+[1.768s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/config
+[1.768s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/config/nav2_params.yaml
+[1.769s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/ament_index/resource_index/package_run_dependencies/fishbot_navigation2
+[1.769s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/ament_index/resource_index/parent_prefix_path/fishbot_navigation2
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/ament_prefix_path.sh
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/ament_prefix_path.dsv
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/path.sh
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/path.dsv
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.bash
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.sh
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.zsh
+[1.771s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.dsv
+[1.772s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.dsv
+[1.772s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/ament_index/resource_index/packages/fishbot_navigation2
+[1.774s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/cmake/fishbot_navigation2Config.cmake
+[1.775s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/cmake/fishbot_navigation2Config-version.cmake
+[1.775s] -- Installing: /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.xml
+[1.795s] Invoked command in '/home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/leiwen/dev_ws/install/learning_urdf:/home/leiwen/dev_ws/install/learning_topic:/home/leiwen/dev_ws/install/learning_tf:/home/leiwen/dev_ws/install/learning_service:/home/leiwen/dev_ws/install/learning_qos:/home/leiwen/dev_ws/install/learning_pkg_python:/home/leiwen/dev_ws/install/learning_parameter:/home/leiwen/dev_ws/install/learning_node:/home/leiwen/dev_ws/install/learning_launch:/home/leiwen/dev_ws/install/learning_action:/home/leiwen/dev_ws/install/learning_gazebo_harmonic:/home/leiwen/dev_ws/install/learning_gazebo:/home/leiwen/dev_ws/install/learning_cv /usr/local/bin/cmake --install /home/leiwen/ROS2/ros2bookcode/chapt7/chapt7_ws/build/fishbot_navigation2
